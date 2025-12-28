@@ -1,0 +1,19 @@
+[
+   { "name" : "Alice Johnson",
+    "age" : 30,
+    "lendBooks" : [ "Harry Potter", "The Hobbit" ]},
+    {
+    "name" : "Bob Smith",
+    "age" : 17, 
+    "lendBooks" : [ "The Catcher in the Rye" ]},
+    {
+    "name" : "Charlie Brown",   
+    "age" : 12,
+    "lendBooks" : [ "DinaDei", "Harry Potter" ]
+    },
+    {
+    "name" : "Diana Prince",
+    "age" : 25,
+    "lendBooks" : [ ]
+    }
+]
